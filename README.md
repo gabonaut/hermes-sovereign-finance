@@ -4,6 +4,8 @@
 
 A Hermes plugin that gives your agent a Smart Agentic Wallet on BNB Chain and Ethereum. Powered by [Altana](https://altana.network).
 
+Listed in the Hermes Marketplace: https://hermesagent.com/marketplace/sovereign-finance
+
 You hold the admin key, and it is a passkey. It stays on your device, and every admin action needs your fingerprint. The agent holds a session key. The wallet contract limits that key to the contracts, functions and daily amounts you approved, until the date you set, and you can revoke it whenever you like.
 
 Inside those limits the agent can provide liquidity on PancakeSwap V3 and Uniswap V3 and rebalance it on a Hermes cron job.
